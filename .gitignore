@@ -1,0 +1,47 @@
+﻿# Models (large files)
+sadtalker/checkpoints/
+sadtalker/gfpgan/
+sadtalker/BFM_Fitting/
+LatentSync/checkpoints/
+LatentSync/checkpoints/whisper/
+
+# Outputs
+outputs/
+inputs/
+sadtalker/results/
+sadtalker_runs/
+
+# Cache
+__pycache__/
+*.pyc
+*.pyo
+.cache/
+*.cache
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temp files
+_fix*.py
+_dl.py
+_check_workflow.py
+_find_files.py
+_verify.py
+
+# Wav2Lip (deprecated, empty)
+Wav2Lip/
+
+# Large media
+*.mp4
+*.wav
+*.avi
+
+# Keep example files
+!sadtalker/examples/**
+!LatentSync/assets/**
